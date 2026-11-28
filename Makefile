@@ -47,7 +47,8 @@ build-acceptance: build-acceptance-config
 
 .PHONY: run
 run: build-acceptance
-	mkdir -p acceptance_tests/junitxml && touch acceptance_tests/junitxml/results.xml
+	mkdir -p acceptance_tests/junitxml && chmod a+rwX acceptance_tests/junitxml \
+	    && touch acceptance_tests/junitxml/results.xml && chmod a+rw acceptance_tests/junitxml/results.xml
 	cd acceptance_tests; docker compose up -d
 
 .PHONY: acceptance
