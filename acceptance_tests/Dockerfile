@@ -45,3 +45,7 @@ COPY . ./
 ENV DOCKER_RUN 1
 
 CMD ["tail", "--follow", "/dev/null"]
+
+# Run as the www-data user instead of root (Trivy DS-0002)
+RUN chown --recursive www-data:www-data /acceptance_tests
+USER www-data

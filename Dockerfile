@@ -174,6 +174,12 @@ RUN --mount=type=cache,target=/var/lib/apt/lists,id=apt-list \
 
 WORKDIR /tmp
 
+# The start-server script runs `fc-cache --really-force --system-only` when fonts
+# are mounted in /etc/qgisserver/fonts, so the system font cache directories must
+# be writable by the non-root user
+RUN mkdir -p /var/cache/fontconfig \
+    && chmod --recursive a+w /usr/share/fonts /var/cache/fontconfig
+
 FROM runner AS runner-server
 
 RUN --mount=type=cache,target=/var/lib/apt/lists,id=apt-list \
@@ -254,8 +260,14 @@ WORKDIR /etc/qgisserver
 EXPOSE 8080
 CMD ["/usr/local/bin/start-server"]
 
+# Run as the www-data user instead of root (Trivy DS-0002), the image already
+# prepares the Apache paths for this user and start-server keeps port 8080
+USER www-data
 
 FROM runner-server AS runner-server-debug
+
+# Needed again as root to install the debug tools
+USER root
 
 RUN --mount=type=cache,target=/var/lib/apt/lists,id=apt-list \
     --mount=type=cache,target=/var/cache,id=var-cache,sharing=locked \
@@ -266,6 +278,9 @@ RUN --mount=type=cache,target=/var/lib/apt/lists,id=apt-list \
 COPY --from=builder-server-debug /usr/local/bin /usr/local/bin/
 COPY --from=builder-server-debug /usr/local/lib /usr/local/lib/
 COPY --from=builder-server-debug /usr/local/share/qgis /usr/local/share/qgis
+
+# Run as the www-data user instead of root (Trivy DS-0002)
+USER www-data
 
 FROM runner AS runner-desktop
 
@@ -290,5 +305,9 @@ FROM builder AS cache
 RUN --mount=type=cache,target=/root/.ccache,id=ccache \
     ccache --show-stats \
     && cp -ar /root/.ccache /.ccache
+
+# Run as the www-data user instead of root (Trivy DS-0002), the files are read
+# with `docker cp` which does not depend on the container user
+USER www-data
 
 CMD ["tail", "-f", "/dev/null"]
