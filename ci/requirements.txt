@@ -1,4 +1,4 @@
-c2cciutils[checks]==1.6.25
+c2cciutils[checks]==1.6.26
 pre-commit==4.7.0
 setuptools>=65.5.1 # not directly required, pinned by Snyk to avoid a vulnerability
 certifi>=2022.12.7 # not directly required, pinned by Snyk to avoid a vulnerability
