@@ -153,7 +153,7 @@ camptocamp/qgis-server:latest:
   ubuntu_24_04/libmuparser2v5: 2.3.3-0.1build1
   ubuntu_24_04/libncursesw6: 6.4+20240113-1ubuntu2.2
   ubuntu_24_04/libnettle8t64: 3.9.1-2.2build1.1
-  ubuntu_24_04/libnghttp2-14: 1.59.0-1ubuntu0.4
+  ubuntu_24_04/libnghttp2-14: 1.59.0-1ubuntu0.5
   ubuntu_24_04/libnpth0t64: 1.6-3.1build1
   ubuntu_24_04/libogg0: 1.3.5-3build1
   ubuntu_24_04/libopenjp2-7: 2.5.0-2ubuntu0.5
@@ -519,7 +519,7 @@ camptocamp/qgis-server:latest-debug:
   ubuntu_24_04/libmuparser2v5: 2.3.3-0.1build1
   ubuntu_24_04/libncursesw6: 6.4+20240113-1ubuntu2.2
   ubuntu_24_04/libnettle8t64: 3.9.1-2.2build1.1
-  ubuntu_24_04/libnghttp2-14: 1.59.0-1ubuntu0.4
+  ubuntu_24_04/libnghttp2-14: 1.59.0-1ubuntu0.5
   ubuntu_24_04/libnpth0t64: 1.6-3.1build1
   ubuntu_24_04/libogg0: 1.3.5-3build1
   ubuntu_24_04/libopenjp2-7: 2.5.0-2ubuntu0.5
@@ -883,7 +883,7 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_24_04/libmuparser2v5: 2.3.3-0.1build1
   ubuntu_24_04/libncursesw6: 6.4+20240113-1ubuntu2.2
   ubuntu_24_04/libnettle8t64: 3.9.1-2.2build1.1
-  ubuntu_24_04/libnghttp2-14: 1.59.0-1ubuntu0.4
+  ubuntu_24_04/libnghttp2-14: 1.59.0-1ubuntu0.5
   ubuntu_24_04/libnpth0t64: 1.6-3.1build1
   ubuntu_24_04/libogg0: 1.3.5-3build1
   ubuntu_24_04/libopenjp2-7: 2.5.0-2ubuntu0.5
