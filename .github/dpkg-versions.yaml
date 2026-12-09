@@ -56,8 +56,8 @@ camptocamp/qgis-server:latest:
   ubuntu_24_04/libbrotli1: 1.1.0-2ubuntu0.1
   ubuntu_24_04/libbsd0: 0.12.1-1build1.1
   ubuntu_24_04/libbz2-1.0: 1.0.8-5.1ubuntu0.1
-  ubuntu_24_04/libc-bin: 2.39-0ubuntu8.12
-  ubuntu_24_04/libc6: 2.39-0ubuntu8.12
+  ubuntu_24_04/libc-bin: 2.39-0ubuntu8.13
+  ubuntu_24_04/libc6: 2.39-0ubuntu8.13
   ubuntu_24_04/libcap-ng0: 0.8.4-2build2
   ubuntu_24_04/libcap2: 1:2.66-5ubuntu2.4
   ubuntu_24_04/libcap2-bin: 1:2.66-5ubuntu2.4
@@ -65,11 +65,11 @@ camptocamp/qgis-server:latest:
   ubuntu_24_04/libcrypt1: 1:4.4.36-4build1
   ubuntu_24_04/libctf-nobfd0: 2.42-4ubuntu2.11
   ubuntu_24_04/libctf0: 2.42-4ubuntu2.11
-  ubuntu_24_04/libcups2t64: 2.4.7-1.2ubuntu7.14
+  ubuntu_24_04/libcups2t64: 2.4.7-1.2ubuntu7.16
   ubuntu_24_04/libcurl3t64-gnutls: 8.5.0-2ubuntu10.16
   ubuntu_24_04/libcurl4t64: 8.5.0-2ubuntu10.16
   ubuntu_24_04/libdb5.3t64: 5.3.28+dfsg2-7
-  ubuntu_24_04/libdbus-1-3: 1.14.10-4ubuntu4.1
+  ubuntu_24_04/libdbus-1-3: 1.14.10-4ubuntu4.2
   ubuntu_24_04/libdebconfclient0: 0.271ubuntu3
   ubuntu_24_04/libdeflate0: 1.19-1build1.1
   ubuntu_24_04/libdouble-conversion3: 3.3.0-1build1
@@ -118,7 +118,7 @@ camptocamp/qgis-server:latest:
   ubuntu_24_04/libgsl27: 2.7.1+dfsg-6ubuntu2
   ubuntu_24_04/libgslcblas0: 2.7.1+dfsg-6ubuntu2
   ubuntu_24_04/libgssapi-krb5-2: 1.20.1-6ubuntu2.12
-  ubuntu_24_04/libgstreamer-plugins-base1.0-0: 1.24.2-1ubuntu0.7
+  ubuntu_24_04/libgstreamer-plugins-base1.0-0: 1.24.2-1ubuntu0.8
   ubuntu_24_04/libgstreamer1.0-0: 1.24.2-1ubuntu0.2
   ubuntu_24_04/libgudev-1.0-0: 1:238-5ubuntu1
   ubuntu_24_04/libharfbuzz0b: 8.3.0-2ubuntu0.1
@@ -425,8 +425,8 @@ camptocamp/qgis-server:latest-debug:
   ubuntu_24_04/libbrotli1: 1.1.0-2ubuntu0.1
   ubuntu_24_04/libbsd0: 0.12.1-1build1.1
   ubuntu_24_04/libbz2-1.0: 1.0.8-5.1ubuntu0.1
-  ubuntu_24_04/libc-bin: 2.39-0ubuntu8.12
-  ubuntu_24_04/libc6: 2.39-0ubuntu8.12
+  ubuntu_24_04/libc-bin: 2.39-0ubuntu8.13
+  ubuntu_24_04/libc6: 2.39-0ubuntu8.13
   ubuntu_24_04/libcap-ng0: 0.8.4-2build2
   ubuntu_24_04/libcap2: 1:2.66-5ubuntu2.4
   ubuntu_24_04/libcap2-bin: 1:2.66-5ubuntu2.4
@@ -434,11 +434,11 @@ camptocamp/qgis-server:latest-debug:
   ubuntu_24_04/libcrypt1: 1:4.4.36-4build1
   ubuntu_24_04/libctf-nobfd0: 2.42-4ubuntu2.11
   ubuntu_24_04/libctf0: 2.42-4ubuntu2.11
-  ubuntu_24_04/libcups2t64: 2.4.7-1.2ubuntu7.14
+  ubuntu_24_04/libcups2t64: 2.4.7-1.2ubuntu7.16
   ubuntu_24_04/libcurl3t64-gnutls: 8.5.0-2ubuntu10.16
   ubuntu_24_04/libcurl4t64: 8.5.0-2ubuntu10.16
   ubuntu_24_04/libdb5.3t64: 5.3.28+dfsg2-7
-  ubuntu_24_04/libdbus-1-3: 1.14.10-4ubuntu4.1
+  ubuntu_24_04/libdbus-1-3: 1.14.10-4ubuntu4.2
   ubuntu_24_04/libdebconfclient0: 0.271ubuntu3
   ubuntu_24_04/libdebuginfod-common: 0.190-1.1ubuntu0.2
   ubuntu_24_04/libdebuginfod1t64: 0.190-1.1ubuntu0.2
@@ -489,7 +489,7 @@ camptocamp/qgis-server:latest-debug:
   ubuntu_24_04/libgsl27: 2.7.1+dfsg-6ubuntu2
   ubuntu_24_04/libgslcblas0: 2.7.1+dfsg-6ubuntu2
   ubuntu_24_04/libgssapi-krb5-2: 1.20.1-6ubuntu2.12
-  ubuntu_24_04/libgstreamer-plugins-base1.0-0: 1.24.2-1ubuntu0.7
+  ubuntu_24_04/libgstreamer-plugins-base1.0-0: 1.24.2-1ubuntu0.8
   ubuntu_24_04/libgstreamer1.0-0: 1.24.2-1ubuntu0.2
   ubuntu_24_04/libgudev-1.0-0: 1:238-5ubuntu1
   ubuntu_24_04/libharfbuzz0b: 8.3.0-2ubuntu0.1
@@ -800,8 +800,8 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_24_04/libbrotli1: 1.1.0-2ubuntu0.1
   ubuntu_24_04/libbsd0: 0.12.1-1build1.1
   ubuntu_24_04/libbz2-1.0: 1.0.8-5.1ubuntu0.1
-  ubuntu_24_04/libc-bin: 2.39-0ubuntu8.12
-  ubuntu_24_04/libc6: 2.39-0ubuntu8.12
+  ubuntu_24_04/libc-bin: 2.39-0ubuntu8.13
+  ubuntu_24_04/libc6: 2.39-0ubuntu8.13
   ubuntu_24_04/libcap-ng0: 0.8.4-2build2
   ubuntu_24_04/libcap2: 1:2.66-5ubuntu2.4
   ubuntu_24_04/libcap2-bin: 1:2.66-5ubuntu2.4
@@ -809,11 +809,11 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_24_04/libcrypt1: 1:4.4.36-4build1
   ubuntu_24_04/libctf-nobfd0: 2.42-4ubuntu2.11
   ubuntu_24_04/libctf0: 2.42-4ubuntu2.11
-  ubuntu_24_04/libcups2t64: 2.4.7-1.2ubuntu7.14
+  ubuntu_24_04/libcups2t64: 2.4.7-1.2ubuntu7.16
   ubuntu_24_04/libcurl3t64-gnutls: 8.5.0-2ubuntu10.16
   ubuntu_24_04/libcurl4t64: 8.5.0-2ubuntu10.16
   ubuntu_24_04/libdb5.3t64: 5.3.28+dfsg2-7
-  ubuntu_24_04/libdbus-1-3: 1.14.10-4ubuntu4.1
+  ubuntu_24_04/libdbus-1-3: 1.14.10-4ubuntu4.2
   ubuntu_24_04/libdebconfclient0: 0.271ubuntu3
   ubuntu_24_04/libdeflate0: 1.19-1build1.1
   ubuntu_24_04/libdouble-conversion3: 3.3.0-1build1
@@ -862,7 +862,7 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_24_04/libgsl27: 2.7.1+dfsg-6ubuntu2
   ubuntu_24_04/libgslcblas0: 2.7.1+dfsg-6ubuntu2
   ubuntu_24_04/libgssapi-krb5-2: 1.20.1-6ubuntu2.12
-  ubuntu_24_04/libgstreamer-plugins-base1.0-0: 1.24.2-1ubuntu0.7
+  ubuntu_24_04/libgstreamer-plugins-base1.0-0: 1.24.2-1ubuntu0.8
   ubuntu_24_04/libgstreamer1.0-0: 1.24.2-1ubuntu0.2
   ubuntu_24_04/libgudev-1.0-0: 1:238-5ubuntu1
   ubuntu_24_04/libharfbuzz0b: 8.3.0-2ubuntu0.1
