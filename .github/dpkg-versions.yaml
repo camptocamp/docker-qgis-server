@@ -1,9 +1,9 @@
 camptocamp/qgis-server:latest:
   ubuntu_22_04/adduser: 3.118ubuntu5
-  ubuntu_22_04/apache2: 2.4.52-1ubuntu4.28
-  ubuntu_22_04/apache2-bin: 2.4.52-1ubuntu4.28
-  ubuntu_22_04/apache2-data: 2.4.52-1ubuntu4.28
-  ubuntu_22_04/apache2-utils: 2.4.52-1ubuntu4.28
+  ubuntu_22_04/apache2: 2.4.52-1ubuntu4.29
+  ubuntu_22_04/apache2-bin: 2.4.52-1ubuntu4.29
+  ubuntu_22_04/apache2-data: 2.4.52-1ubuntu4.29
+  ubuntu_22_04/apache2-utils: 2.4.52-1ubuntu4.29
   ubuntu_22_04/apt: 2.4.15ubuntu0.1
   ubuntu_22_04/base-passwd: 3.5.52build1
   ubuntu_22_04/bash: 5.1-6ubuntu1.1
@@ -70,7 +70,7 @@ camptocamp/qgis-server:latest:
   ubuntu_22_04/libcrypt1: 1:4.4.27-1
   ubuntu_22_04/libctf-nobfd0: 2.38-4ubuntu2.14
   ubuntu_22_04/libctf0: 2.38-4ubuntu2.14
-  ubuntu_22_04/libcups2: 2.4.1op1-1ubuntu4.23
+  ubuntu_22_04/libcups2: 2.4.1op1-1ubuntu4.24
   ubuntu_22_04/libcurl3-gnutls: 7.81.0-1ubuntu1.30
   ubuntu_22_04/libcurl4: 7.81.0-1ubuntu1.30
   ubuntu_22_04/libdav1d5: 0.9.2-1ubuntu0.1
@@ -412,10 +412,10 @@ camptocamp/qgis-server:latest:
   ubuntu_22_04/xvfb: 2:21.1.4-2ubuntu1.7~22.04.16
 camptocamp/qgis-server:latest-desktop:
   ubuntu_22_04/adduser: 3.118ubuntu5
-  ubuntu_22_04/apache2: 2.4.52-1ubuntu4.28
-  ubuntu_22_04/apache2-bin: 2.4.52-1ubuntu4.28
-  ubuntu_22_04/apache2-data: 2.4.52-1ubuntu4.28
-  ubuntu_22_04/apache2-utils: 2.4.52-1ubuntu4.28
+  ubuntu_22_04/apache2: 2.4.52-1ubuntu4.29
+  ubuntu_22_04/apache2-bin: 2.4.52-1ubuntu4.29
+  ubuntu_22_04/apache2-data: 2.4.52-1ubuntu4.29
+  ubuntu_22_04/apache2-utils: 2.4.52-1ubuntu4.29
   ubuntu_22_04/apt: 2.4.15ubuntu0.1
   ubuntu_22_04/base-passwd: 3.5.52build1
   ubuntu_22_04/bash: 5.1-6ubuntu1.1
@@ -483,7 +483,7 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_22_04/libcrypt1: 1:4.4.27-1
   ubuntu_22_04/libctf-nobfd0: 2.38-4ubuntu2.14
   ubuntu_22_04/libctf0: 2.38-4ubuntu2.14
-  ubuntu_22_04/libcups2: 2.4.1op1-1ubuntu4.23
+  ubuntu_22_04/libcups2: 2.4.1op1-1ubuntu4.24
   ubuntu_22_04/libcurl3-gnutls: 7.81.0-1ubuntu1.30
   ubuntu_22_04/libcurl4: 7.81.0-1ubuntu1.30
   ubuntu_22_04/libdav1d5: 0.9.2-1ubuntu0.1
