@@ -1,9 +1,9 @@
 camptocamp/qgis-server:latest:
   ubuntu_24_04/adduser: 3.137ubuntu1
-  ubuntu_24_04/apache2: 2.4.58-1ubuntu8.20
-  ubuntu_24_04/apache2-bin: 2.4.58-1ubuntu8.20
-  ubuntu_24_04/apache2-data: 2.4.58-1ubuntu8.20
-  ubuntu_24_04/apache2-utils: 2.4.58-1ubuntu8.20
+  ubuntu_24_04/apache2: 2.4.58-1ubuntu8.21
+  ubuntu_24_04/apache2-bin: 2.4.58-1ubuntu8.21
+  ubuntu_24_04/apache2-data: 2.4.58-1ubuntu8.21
+  ubuntu_24_04/apache2-utils: 2.4.58-1ubuntu8.21
   ubuntu_24_04/apt: 2.8.4ubuntu0.1
   ubuntu_24_04/base-passwd: 3.6.3build1
   ubuntu_24_04/bash: 5.2.21-2ubuntu4
@@ -65,7 +65,7 @@ camptocamp/qgis-server:latest:
   ubuntu_24_04/libcrypt1: 1:4.4.36-4build1
   ubuntu_24_04/libctf-nobfd0: 2.42-4ubuntu2.11
   ubuntu_24_04/libctf0: 2.42-4ubuntu2.11
-  ubuntu_24_04/libcups2t64: 2.4.7-1.2ubuntu7.16
+  ubuntu_24_04/libcups2t64: 2.4.7-1.2ubuntu7.17
   ubuntu_24_04/libcurl3t64-gnutls: 8.5.0-2ubuntu10.16
   ubuntu_24_04/libcurl4t64: 8.5.0-2ubuntu10.16
   ubuntu_24_04/libdb5.3t64: 5.3.28+dfsg2-7
@@ -360,10 +360,10 @@ camptocamp/qgis-server:latest:
   ubuntu_24_04/xvfb: 2:21.1.12-1ubuntu1.5
 camptocamp/qgis-server:latest-debug:
   ubuntu_24_04/adduser: 3.137ubuntu1
-  ubuntu_24_04/apache2: 2.4.58-1ubuntu8.20
-  ubuntu_24_04/apache2-bin: 2.4.58-1ubuntu8.20
-  ubuntu_24_04/apache2-data: 2.4.58-1ubuntu8.20
-  ubuntu_24_04/apache2-utils: 2.4.58-1ubuntu8.20
+  ubuntu_24_04/apache2: 2.4.58-1ubuntu8.21
+  ubuntu_24_04/apache2-bin: 2.4.58-1ubuntu8.21
+  ubuntu_24_04/apache2-data: 2.4.58-1ubuntu8.21
+  ubuntu_24_04/apache2-utils: 2.4.58-1ubuntu8.21
   ubuntu_24_04/apt: 2.8.4ubuntu0.1
   ubuntu_24_04/base-passwd: 3.6.3build1
   ubuntu_24_04/bash: 5.2.21-2ubuntu4
@@ -427,7 +427,7 @@ camptocamp/qgis-server:latest-debug:
   ubuntu_24_04/libcrypt1: 1:4.4.36-4build1
   ubuntu_24_04/libctf-nobfd0: 2.42-4ubuntu2.11
   ubuntu_24_04/libctf0: 2.42-4ubuntu2.11
-  ubuntu_24_04/libcups2t64: 2.4.7-1.2ubuntu7.16
+  ubuntu_24_04/libcups2t64: 2.4.7-1.2ubuntu7.17
   ubuntu_24_04/libcurl3t64-gnutls: 8.5.0-2ubuntu10.16
   ubuntu_24_04/libcurl4t64: 8.5.0-2ubuntu10.16
   ubuntu_24_04/libdb5.3t64: 5.3.28+dfsg2-7
@@ -729,10 +729,10 @@ camptocamp/qgis-server:latest-debug:
   ubuntu_24_04/xvfb: 2:21.1.12-1ubuntu1.5
 camptocamp/qgis-server:latest-desktop:
   ubuntu_24_04/adduser: 3.137ubuntu1
-  ubuntu_24_04/apache2: 2.4.58-1ubuntu8.20
-  ubuntu_24_04/apache2-bin: 2.4.58-1ubuntu8.20
-  ubuntu_24_04/apache2-data: 2.4.58-1ubuntu8.20
-  ubuntu_24_04/apache2-utils: 2.4.58-1ubuntu8.20
+  ubuntu_24_04/apache2: 2.4.58-1ubuntu8.21
+  ubuntu_24_04/apache2-bin: 2.4.58-1ubuntu8.21
+  ubuntu_24_04/apache2-data: 2.4.58-1ubuntu8.21
+  ubuntu_24_04/apache2-utils: 2.4.58-1ubuntu8.21
   ubuntu_24_04/apt: 2.8.4ubuntu0.1
   ubuntu_24_04/base-passwd: 3.6.3build1
   ubuntu_24_04/bash: 5.2.21-2ubuntu4
@@ -795,7 +795,7 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_24_04/libcrypt1: 1:4.4.36-4build1
   ubuntu_24_04/libctf-nobfd0: 2.42-4ubuntu2.11
   ubuntu_24_04/libctf0: 2.42-4ubuntu2.11
-  ubuntu_24_04/libcups2t64: 2.4.7-1.2ubuntu7.16
+  ubuntu_24_04/libcups2t64: 2.4.7-1.2ubuntu7.17
   ubuntu_24_04/libcurl3t64-gnutls: 8.5.0-2ubuntu10.16
   ubuntu_24_04/libcurl4t64: 8.5.0-2ubuntu10.16
   ubuntu_24_04/libdb5.3t64: 5.3.28+dfsg2-7
