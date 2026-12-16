@@ -49,9 +49,9 @@ camptocamp/qgis-server:latest:
   ubuntu_22_04/libattr1: 1:2.5.1-1ubuntu0.1
   ubuntu_22_04/libaudit-common: 1:3.0.7-1build1
   ubuntu_22_04/libaudit1: 1:3.0.7-1build1
-  ubuntu_22_04/libavahi-client3: 0.8-5ubuntu5.5
-  ubuntu_22_04/libavahi-common-data: 0.8-5ubuntu5.5
-  ubuntu_22_04/libavahi-common3: 0.8-5ubuntu5.5
+  ubuntu_22_04/libavahi-client3: 0.8-5ubuntu5.6
+  ubuntu_22_04/libavahi-common-data: 0.8-5ubuntu5.6
+  ubuntu_22_04/libavahi-common3: 0.8-5ubuntu5.6
   ubuntu_22_04/libbinutils: 2.38-4ubuntu2.14
   ubuntu_22_04/libblas3: 3.10.0-2ubuntu1
   ubuntu_22_04/libblkid1: 2.37.2-4ubuntu3.6
@@ -131,7 +131,7 @@ camptocamp/qgis-server:latest:
   ubuntu_22_04/libgsl27: 2.7.1+dfsg-3
   ubuntu_22_04/libgslcblas0: 2.7.1+dfsg-3
   ubuntu_22_04/libgssapi-krb5-2: 1.19.2-2ubuntu0.12
-  ubuntu_22_04/libgstreamer-plugins-base1.0-0: 1.20.1-1ubuntu0.10
+  ubuntu_22_04/libgstreamer-plugins-base1.0-0: 1.20.1-1ubuntu0.11
   ubuntu_22_04/libgstreamer1.0-0: 1.20.3-0ubuntu1.2
   ubuntu_22_04/libgudev-1.0-0: 1:237-2build1
   ubuntu_22_04/libharfbuzz0b: 2.7.4-1ubuntu3.2
@@ -202,7 +202,7 @@ camptocamp/qgis-server:latest:
   ubuntu_22_04/libpcre3: 2:8.39-13ubuntu0.22.04.1
   ubuntu_22_04/libpdal-base13: 2.3.0+ds-2ubuntu4
   ubuntu_22_04/libpdal-util13: 2.3.0+ds-2ubuntu4
-  ubuntu_22_04/libperl5.34: 5.34.0-3ubuntu1.11
+  ubuntu_22_04/libperl5.34: 5.34.0-3ubuntu1.12
   ubuntu_22_04/libpixman-1-0: 0.40.0-1ubuntu0.22.04.1
   ubuntu_22_04/libpng16-16: 1.6.37-3ubuntu0.7
   ubuntu_22_04/libpoppler118: 22.02.0-2ubuntu0.15
@@ -361,9 +361,9 @@ camptocamp/qgis-server:latest:
   ubuntu_22_04/openssl: 3.0.2-0ubuntu1.31
   ubuntu_22_04/passwd: 1:4.8.1-2ubuntu2.3
   ubuntu_22_04/pdal: 2.3.0+ds-2ubuntu4
-  ubuntu_22_04/perl: 5.34.0-3ubuntu1.11
-  ubuntu_22_04/perl-base: 5.34.0-3ubuntu1.11
-  ubuntu_22_04/perl-modules-5.34: 5.34.0-3ubuntu1.11
+  ubuntu_22_04/perl: 5.34.0-3ubuntu1.12
+  ubuntu_22_04/perl-base: 5.34.0-3ubuntu1.12
+  ubuntu_22_04/perl-modules-5.34: 5.34.0-3ubuntu1.12
   ubuntu_22_04/procps: 2:3.3.17-6ubuntu2.1
   ubuntu_22_04/proj-data: 8.2.1-1
   ubuntu_22_04/python-is-python3: 3.9.2-2
@@ -374,14 +374,14 @@ camptocamp/qgis-server:latest:
   ubuntu_22_04/python3-numpy: 1:1.21.5-1ubuntu22.04.1
   ubuntu_22_04/python3-pil: 9.0.1-1ubuntu0.7
   ubuntu_22_04/python3-pip: 22.0.2+dfsg-1ubuntu0.7
-  ubuntu_22_04/python3-pkg-resources: 59.6.0-1.2ubuntu0.22.04.3
+  ubuntu_22_04/python3-pkg-resources: 59.6.0-1.2ubuntu0.22.04.4
   ubuntu_22_04/python3-pyqt5: 5.15.6+dfsg-1ubuntu3
   ubuntu_22_04/python3-pyqt5.qsci: 2.11.6+dfsg-4
   ubuntu_22_04/python3-pyqt5.qtmultimedia: 5.15.6+dfsg-1ubuntu3
   ubuntu_22_04/python3-pyqt5.qtpositioning: 5.15.6+dfsg-1ubuntu3
   ubuntu_22_04/python3-pyqt5.qtsql: 5.15.6+dfsg-1ubuntu3
   ubuntu_22_04/python3-pyqt5.sip: 12.9.1-1build1
-  ubuntu_22_04/python3-setuptools: 59.6.0-1.2ubuntu0.22.04.3
+  ubuntu_22_04/python3-setuptools: 59.6.0-1.2ubuntu0.22.04.4
   ubuntu_22_04/python3-wheel: 0.37.1-2ubuntu0.22.04.1
   ubuntu_22_04/python3.10: 3.10.12-1~22.04.19
   ubuntu_22_04/python3.10-minimal: 3.10.12-1~22.04.19
@@ -462,9 +462,9 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_22_04/libattr1: 1:2.5.1-1ubuntu0.1
   ubuntu_22_04/libaudit-common: 1:3.0.7-1build1
   ubuntu_22_04/libaudit1: 1:3.0.7-1build1
-  ubuntu_22_04/libavahi-client3: 0.8-5ubuntu5.5
-  ubuntu_22_04/libavahi-common-data: 0.8-5ubuntu5.5
-  ubuntu_22_04/libavahi-common3: 0.8-5ubuntu5.5
+  ubuntu_22_04/libavahi-client3: 0.8-5ubuntu5.6
+  ubuntu_22_04/libavahi-common-data: 0.8-5ubuntu5.6
+  ubuntu_22_04/libavahi-common3: 0.8-5ubuntu5.6
   ubuntu_22_04/libbinutils: 2.38-4ubuntu2.14
   ubuntu_22_04/libblas3: 3.10.0-2ubuntu1
   ubuntu_22_04/libblkid1: 2.37.2-4ubuntu3.6
@@ -544,7 +544,7 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_22_04/libgsl27: 2.7.1+dfsg-3
   ubuntu_22_04/libgslcblas0: 2.7.1+dfsg-3
   ubuntu_22_04/libgssapi-krb5-2: 1.19.2-2ubuntu0.12
-  ubuntu_22_04/libgstreamer-plugins-base1.0-0: 1.20.1-1ubuntu0.10
+  ubuntu_22_04/libgstreamer-plugins-base1.0-0: 1.20.1-1ubuntu0.11
   ubuntu_22_04/libgstreamer1.0-0: 1.20.3-0ubuntu1.2
   ubuntu_22_04/libgudev-1.0-0: 1:237-2build1
   ubuntu_22_04/libharfbuzz0b: 2.7.4-1ubuntu3.2
@@ -615,7 +615,7 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_22_04/libpcre3: 2:8.39-13ubuntu0.22.04.1
   ubuntu_22_04/libpdal-base13: 2.3.0+ds-2ubuntu4
   ubuntu_22_04/libpdal-util13: 2.3.0+ds-2ubuntu4
-  ubuntu_22_04/libperl5.34: 5.34.0-3ubuntu1.11
+  ubuntu_22_04/libperl5.34: 5.34.0-3ubuntu1.12
   ubuntu_22_04/libpixman-1-0: 0.40.0-1ubuntu0.22.04.1
   ubuntu_22_04/libpng16-16: 1.6.37-3ubuntu0.7
   ubuntu_22_04/libpoppler118: 22.02.0-2ubuntu0.15
@@ -781,9 +781,9 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_22_04/openssl: 3.0.2-0ubuntu1.31
   ubuntu_22_04/passwd: 1:4.8.1-2ubuntu2.3
   ubuntu_22_04/pdal: 2.3.0+ds-2ubuntu4
-  ubuntu_22_04/perl: 5.34.0-3ubuntu1.11
-  ubuntu_22_04/perl-base: 5.34.0-3ubuntu1.11
-  ubuntu_22_04/perl-modules-5.34: 5.34.0-3ubuntu1.11
+  ubuntu_22_04/perl: 5.34.0-3ubuntu1.12
+  ubuntu_22_04/perl-base: 5.34.0-3ubuntu1.12
+  ubuntu_22_04/perl-modules-5.34: 5.34.0-3ubuntu1.12
   ubuntu_22_04/procps: 2:3.3.17-6ubuntu2.1
   ubuntu_22_04/proj-data: 8.2.1-1
   ubuntu_22_04/python-is-python3: 3.9.2-2
@@ -794,14 +794,14 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_22_04/python3-numpy: 1:1.21.5-1ubuntu22.04.1
   ubuntu_22_04/python3-pil: 9.0.1-1ubuntu0.7
   ubuntu_22_04/python3-pip: 22.0.2+dfsg-1ubuntu0.7
-  ubuntu_22_04/python3-pkg-resources: 59.6.0-1.2ubuntu0.22.04.3
+  ubuntu_22_04/python3-pkg-resources: 59.6.0-1.2ubuntu0.22.04.4
   ubuntu_22_04/python3-pyqt5: 5.15.6+dfsg-1ubuntu3
   ubuntu_22_04/python3-pyqt5.qsci: 2.11.6+dfsg-4
   ubuntu_22_04/python3-pyqt5.qtmultimedia: 5.15.6+dfsg-1ubuntu3
   ubuntu_22_04/python3-pyqt5.qtpositioning: 5.15.6+dfsg-1ubuntu3
   ubuntu_22_04/python3-pyqt5.qtsql: 5.15.6+dfsg-1ubuntu3
   ubuntu_22_04/python3-pyqt5.sip: 12.9.1-1build1
-  ubuntu_22_04/python3-setuptools: 59.6.0-1.2ubuntu0.22.04.3
+  ubuntu_22_04/python3-setuptools: 59.6.0-1.2ubuntu0.22.04.4
   ubuntu_22_04/python3-wheel: 0.37.1-2ubuntu0.22.04.1
   ubuntu_22_04/python3.10: 3.10.12-1~22.04.19
   ubuntu_22_04/python3.10-minimal: 3.10.12-1~22.04.19
