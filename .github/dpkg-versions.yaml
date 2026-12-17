@@ -418,7 +418,7 @@ camptocamp/qgis-server:latest:
   ubuntu_26_04/libzvbi0t64: 0.2.44-1ubuntu2
   ubuntu_26_04/lighttpd: 1.4.82-2ubuntu2
   ubuntu_26_04/login: 1:4.16.0-2+really2.41.3-3ubuntu2.4
-  ubuntu_26_04/login.defs: 1:4.17.4-2ubuntu3.1
+  ubuntu_26_04/login.defs: 1:4.17.4-2ubuntu3.2
   ubuntu_26_04/logsave: 1.47.2-3ubuntu4
   ubuntu_26_04/mawk: 1.3.4.20260129-1
   ubuntu_26_04/media-types: 14.0.0build1
@@ -430,7 +430,7 @@ camptocamp/qgis-server:latest:
   ubuntu_26_04/ocl-icd-libopencl1: 2.3.4-1
   ubuntu_26_04/openssl: 3.5.5-1ubuntu3.8
   ubuntu_26_04/openssl-provider-legacy: 3.5.5-1ubuntu3.8
-  ubuntu_26_04/passwd: 1:4.17.4-2ubuntu3.1
+  ubuntu_26_04/passwd: 1:4.17.4-2ubuntu3.2
   ubuntu_26_04/perl: 5.40.1-7ubuntu0.6
   ubuntu_26_04/perl-base: 5.40.1-7ubuntu0.6
   ubuntu_26_04/perl-modules-5.40: 5.40.1-7ubuntu0.6
@@ -917,7 +917,7 @@ camptocamp/qgis-server:latest-debug:
   ubuntu_26_04/libzvbi0t64: 0.2.44-1ubuntu2
   ubuntu_26_04/lighttpd: 1.4.82-2ubuntu2
   ubuntu_26_04/login: 1:4.16.0-2+really2.41.3-3ubuntu2.4
-  ubuntu_26_04/login.defs: 1:4.17.4-2ubuntu3.1
+  ubuntu_26_04/login.defs: 1:4.17.4-2ubuntu3.2
   ubuntu_26_04/logsave: 1.47.2-3ubuntu4
   ubuntu_26_04/mawk: 1.3.4.20260129-1
   ubuntu_26_04/media-types: 14.0.0build1
@@ -929,7 +929,7 @@ camptocamp/qgis-server:latest-debug:
   ubuntu_26_04/ocl-icd-libopencl1: 2.3.4-1
   ubuntu_26_04/openssl: 3.5.5-1ubuntu3.8
   ubuntu_26_04/openssl-provider-legacy: 3.5.5-1ubuntu3.8
-  ubuntu_26_04/passwd: 1:4.17.4-2ubuntu3.1
+  ubuntu_26_04/passwd: 1:4.17.4-2ubuntu3.2
   ubuntu_26_04/perl: 5.40.1-7ubuntu0.6
   ubuntu_26_04/perl-base: 5.40.1-7ubuntu0.6
   ubuntu_26_04/perl-modules-5.40: 5.40.1-7ubuntu0.6
@@ -1108,7 +1108,7 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_24_04/libgslcblas0: 2.7.1+dfsg-6ubuntu2
   ubuntu_24_04/libgssapi-krb5-2: 1.20.1-6ubuntu2.12
   ubuntu_24_04/libgstreamer-plugins-base1.0-0: 1.24.2-1ubuntu0.9
-  ubuntu_24_04/libgstreamer1.0-0: 1.24.2-1ubuntu0.2
+  ubuntu_24_04/libgstreamer1.0-0: 1.24.2-1ubuntu0.3
   ubuntu_24_04/libgudev-1.0-0: 1:238-5ubuntu1
   ubuntu_24_04/libharfbuzz0b: 8.3.0-2ubuntu0.1
   ubuntu_24_04/libhogweed6t64: 3.9.1-2.2build1.1
@@ -1169,9 +1169,9 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_24_04/libpugixml1v5: 1.14-0.1build1
   ubuntu_24_04/libpulse0: 1:16.1+dfsg1-2ubuntu10.1
   ubuntu_24_04/libpython3-stdlib: 3.12.3-0ubuntu2.1
-  ubuntu_24_04/libpython3.12-minimal: 3.12.3-1ubuntu0.18
-  ubuntu_24_04/libpython3.12-stdlib: 3.12.3-1ubuntu0.18
-  ubuntu_24_04/libpython3.12t64: 3.12.3-1ubuntu0.18
+  ubuntu_24_04/libpython3.12-minimal: 3.12.3-1ubuntu0.19
+  ubuntu_24_04/libpython3.12-stdlib: 3.12.3-1ubuntu0.19
+  ubuntu_24_04/libpython3.12t64: 3.12.3-1ubuntu0.19
   ubuntu_24_04/libqca-qt5-2: 2.3.8-1build3
   ubuntu_24_04/libqca-qt5-2-plugins: 2.3.8-1build3
   ubuntu_24_04/libqscintilla2-qt5-15: 2.14.1+dfsg-1build3
@@ -1300,7 +1300,7 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_24_04/libxxhash0: 0.8.2-2build1
   ubuntu_24_04/libzip4t64: 1.7.3-1.1ubuntu2
   ubuntu_24_04/libzstd1: 1.5.5+dfsg2-2ubuntu0.1
-  ubuntu_24_04/login: 1:4.13+dfsg1-4ubuntu3.2
+  ubuntu_24_04/login: 1:4.13+dfsg1-4ubuntu3.4
   ubuntu_24_04/logsave: 1.47.0-2.4~exp1ubuntu4.1
   ubuntu_24_04/mawk: 1.3.4.20240123-1build1
   ubuntu_24_04/media-types: 10.1.0
@@ -1311,7 +1311,7 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_24_04/netbase: '6.4'
   ubuntu_24_04/ocl-icd-libopencl1: 2.3.2-1build1
   ubuntu_24_04/openssl: 3.0.13-0ubuntu3.18
-  ubuntu_24_04/passwd: 1:4.13+dfsg1-4ubuntu3.2
+  ubuntu_24_04/passwd: 1:4.13+dfsg1-4ubuntu3.4
   ubuntu_24_04/perl: 5.38.2-3.2ubuntu0.8
   ubuntu_24_04/perl-base: 5.38.2-3.2ubuntu0.8
   ubuntu_24_04/perl-modules-5.38: 5.38.2-3.2ubuntu0.8
@@ -1332,8 +1332,8 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_24_04/python3-pyqt5.sip: 12.13.0-1build3
   ubuntu_24_04/python3-setuptools: 68.1.2-2ubuntu1.3
   ubuntu_24_04/python3-wheel: 0.42.0-2
-  ubuntu_24_04/python3.12: 3.12.3-1ubuntu0.18
-  ubuntu_24_04/python3.12-minimal: 3.12.3-1ubuntu0.18
+  ubuntu_24_04/python3.12: 3.12.3-1ubuntu0.19
+  ubuntu_24_04/python3.12-minimal: 3.12.3-1ubuntu0.19
   ubuntu_24_04/qt3d-assimpsceneimport-plugin: 5.15.13+dfsg-1
   ubuntu_24_04/qt3d-defaultgeometryloader-plugin: 5.15.13+dfsg-1
   ubuntu_24_04/qt3d-gltfsceneio-plugin: 5.15.13+dfsg-1
