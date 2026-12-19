@@ -170,7 +170,11 @@ RUN --mount=type=cache,target=/var/lib/apt/lists,id=apt-list \
         libqt6printsupport6 libqt6webenginecore6 libqt6uitools6 \
         libqwt-qt5-6 libspatialite8t64 libsqlite3-0 libqt6keychain1 \
         libqt6serialport6 libqt6quickwidgets6 libexiv2-28 libprotobuf32t64 libprotobuf-lite32t64 \
-        libgsl28 libzstd1 libdraco9 libqt6multimediawidgets6
+        libgsl28 libzstd1 libdraco9 libqt6multimediawidgets6 \
+    # The Ubuntu 26.04 image ships Canonical's Pebble as an untracked Go binary (not
+    # patchable by apt, https://bugs.launchpad.net/cloud-images/+bug/2153133), we don't use it
+    && rm -rf /usr/bin/pebble /var/lib/pebble \
+    && test ! -e /usr/bin/pebble
 
 WORKDIR /tmp
 
