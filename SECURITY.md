@@ -23,7 +23,8 @@
 | 3.42          | Unsupported     |                 |                               |
 | 3.42-gdal3.10 | Unsupported     | 3.42            | Version based on Ubuntu 24.04 |
 | 3.44          | Best effort     |                 |                               |
-| 3.44-gdal3.10 | Best effort     | 3.44, ltr       | Version based on Ubuntu 24.04 |
+| 3.44-gdal3.10 | Unsupported     |                 | Version based on Ubuntu 24.04 |
+| 3.44-gdal3.11 | Best effort     | 3.44, ltr       | Version based on Ubuntu 24.04 |
 | 4.0           | Best effort     |                 |                               |
 | 4.0-gdal3.13  | Best effort     | 4.0             | Version based on Ubuntu 26.04 |
 | 4.2           | Best effort     |                 |                               |
