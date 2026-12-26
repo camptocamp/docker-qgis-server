@@ -142,6 +142,16 @@ jobs:
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
+      # The containerd image store of Docker 29 (default on ubuntu-26.04 runners) keeps and
+      # pushes the layers of a `docker load`-ed archive uncompressed; the classic storage
+      # driver recompresses all layers with gzip on push, which is what the image consumers
+      # (syft SBOM, ...) expect, see https://github.com/aquasecurity/trivy/issues/11748.
+      - name: Use the classic image store to publish gzip compressed layers
+        run: |
+          echo '{"features": {"containerd-snapshotter": false}}' | sudo tee /etc/docker/daemon.json
+          sudo systemctl restart docker
+          docker info -f '{{ .DriverStatus }}'
+
       - uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
         with:
           version: latest-known
