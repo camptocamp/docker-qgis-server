@@ -165,7 +165,7 @@ camptocamp/qgis-server:latest:
   ubuntu_26_04/libjbig0: 2.1-6.1ubuntu3
   ubuntu_26_04/libjpeg-turbo8: 2.1.5-4ubuntu4
   ubuntu_26_04/libjpeg8: 8c-2ubuntu12
-  ubuntu_26_04/libjxl0.11: 0.11.1-6ubuntu4.4
+  ubuntu_26_04/libjxl0.11: 0.11.1-6ubuntu4.5
   ubuntu_26_04/libk5crypto3: 1.22.1-2ubuntu4.4
   ubuntu_26_04/libkeyutils1: 1.6.3-6ubuntu3
   ubuntu_26_04/libkrb5-3: 1.22.1-2ubuntu4.4
@@ -318,7 +318,7 @@ camptocamp/qgis-server:latest:
   ubuntu_26_04/libspa-0.2-modules: 1.6.2-1ubuntu1.1
   ubuntu_26_04/libspatialite8t64: 5.1.0-3ubuntu2
   ubuntu_26_04/libspeex1: 1.2.1-3ubuntu0.26.04.1
-  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.5
+  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.7
   ubuntu_26_04/libsrt1.5-gnutls: 1.5.4-3
   ubuntu_26_04/libss2: 1.47.2-3ubuntu4
   ubuntu_26_04/libssh-4: 0.11.3-1ubuntu2.1
@@ -659,7 +659,7 @@ camptocamp/qgis-server:latest-debug:
   ubuntu_26_04/libjpeg-turbo8: 2.1.5-4ubuntu4
   ubuntu_26_04/libjpeg8: 8c-2ubuntu12
   ubuntu_26_04/libjson-c5: 0.18+ds-3
-  ubuntu_26_04/libjxl0.11: 0.11.1-6ubuntu4.4
+  ubuntu_26_04/libjxl0.11: 0.11.1-6ubuntu4.5
   ubuntu_26_04/libk5crypto3: 1.22.1-2ubuntu4.4
   ubuntu_26_04/libkeyutils1: 1.6.3-6ubuntu3
   ubuntu_26_04/libkrb5-3: 1.22.1-2ubuntu4.4
@@ -815,7 +815,7 @@ camptocamp/qgis-server:latest-debug:
   ubuntu_26_04/libspa-0.2-modules: 1.6.2-1ubuntu1.1
   ubuntu_26_04/libspatialite8t64: 5.1.0-3ubuntu2
   ubuntu_26_04/libspeex1: 1.2.1-3ubuntu0.26.04.1
-  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.5
+  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.7
   ubuntu_26_04/libsrt1.5-gnutls: 1.5.4-3
   ubuntu_26_04/libss2: 1.47.2-3ubuntu4
   ubuntu_26_04/libssh-4: 0.11.3-1ubuntu2.1
@@ -1233,7 +1233,7 @@ camptocamp/qgis-server:latest-desktop:
   ubuntu_24_04/libsndfile1: 1.2.2-1ubuntu5.24.04.3
   ubuntu_24_04/libspatialindex6: 1.9.3-3build1
   ubuntu_24_04/libspatialite8t64: 5.1.0-3build1
-  ubuntu_24_04/libsqlite3-0: 3.45.1-1ubuntu2.12
+  ubuntu_24_04/libsqlite3-0: 3.45.1-1ubuntu2.15
   ubuntu_24_04/libss2: 1.47.0-2.4~exp1ubuntu4.1
   ubuntu_24_04/libssh-4: 0.10.6-2ubuntu0.6
   ubuntu_24_04/libssl3t64: 3.0.13-0ubuntu3.18
